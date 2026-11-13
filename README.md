@@ -32,6 +32,22 @@ IR Blaster | Yes
 
 ![Meizu 21 PRO](https://fms.res.meizu.com/dms/2024/02/29/7d591b01-952f-4819-846d-379603a22221.png "Meizu 21 PRO")
 
+## PixelOS 17 DroidSpaces build
+
+Use the `meizu21pro-droidspaces` branch of `mxihan/android_manifest` and follow
+[the build instructions](https://github.com/mxihan/android_manifest/blob/meizu21pro-droidspaces/docs-meizu21pro.md).
+
+`BoardConfigDroidSpaces.mk` consumes generated inputs in `droidspaces-prebuilt/`.
+The preparation script in `mxihan/meizu21pro-droidspaces-kernel` combines the
+published DroidSpaces Image, matching PixelOS base images, rebuilt GCC/IR
+modules, and official KernelSU v3.3.1 LKM assets. KernelSU Manager is installed
+separately by the user.
+
+The device overlays include NR and Wi-Fi signal thresholds. VoIP handset and
+speaker capture use two microphones and the Fluence Endfire processing graph.
+Consumer IR uses five supported carrier rates with persistent device-node and
+SELinux property permissions.
+
 ## Copyright
 
 ```

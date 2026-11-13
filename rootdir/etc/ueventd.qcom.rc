@@ -596,3 +596,6 @@ subsystem mem_buf_vm
 
 #Virtualization Attributes
 /dev/gunyah                 0666   root     root
+
+# Consumer IR is recreated by the kernel driver.
+/dev/lirc0 0660 system system

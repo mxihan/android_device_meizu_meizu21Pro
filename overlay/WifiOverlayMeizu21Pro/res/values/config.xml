@@ -34,8 +34,10 @@
         <item>0</item>
     </integer-array>
     <integer-array name="config_wifiRssiLevelThresholds">
+        <item>-88</item>
         <item>-77</item>
-        <item>-63</item>
+        <item>-66</item>
+        <item>-55</item>
     </integer-array>
     <bool name="config_wifi5ghzSupport">true</bool>
     <bool name="config_wifi6ghzSupport">true</bool>

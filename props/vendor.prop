@@ -222,3 +222,6 @@ vendor.usb.use_gadget_hal=1
 
 # Wi-Fi
 wifi.aware.interface=wifi-aware0
+
+# Clock-backed consumer IR carrier frequencies.
+vendor.ir.carrier_freqs=36000,36000,38000,38000,39500,39500,40000,40000,56000,56000

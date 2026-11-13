@@ -203,7 +203,7 @@ on boot
 
     # Permissions for ir_tx, add by zuowang@bsp{@
     chown system system /dev/lirc0
-    chmod 0777 /dev/lirc0
+    chmod 0660 /dev/lirc0
     chown system system /sys/class/rc/rc0/transmit
     chmod 0666  /sys/class/rc/rc0/transmit
     # @}

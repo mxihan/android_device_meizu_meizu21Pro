@@ -32,3 +32,13 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=$(PRODUCT_SYSTEM_NAME)
 
 PRODUCT_GMS_CLIENTID_BASE := android-meizu
+
+
+# DroidSpaces prebuilt kernel intentionally carries vendor-required configs that Android 17 FCM 8 lists as n.
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
+
+# Use the verified prebuilt vendor_boot image; do not regenerate its ramdisk.
+PRODUCT_BUILD_VENDOR_BOOT_IMAGE := false
+
+# Build the current init_boot and inject KernelSU before AVB signing.
+PRODUCT_BUILD_INIT_BOOT_IMAGE := true

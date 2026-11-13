@@ -287,3 +287,6 @@ WPA_SUPPLICANT_VERSION := VER_0_8_X
 
 # Include the proprietary files BoardConfig.
 include vendor/meizu/meizu21Pro/BoardConfigVendor.mk
+
+# Integrate the user-requested, verified DroidSpaces kernel.
+include $(DEVICE_PATH)/BoardConfigDroidSpaces.mk
