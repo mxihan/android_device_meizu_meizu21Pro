@@ -220,25 +220,23 @@
             </routes>
         </module>
 
-        <!-- A2DP Input Audio HAL -->
-        <module name="a2dp" halVersion="2.0">
+        <!-- Route LHDC v5 through the Bluetooth stack's software encoder. -->
+        <module name="bluetooth_qti" halVersion="2.0">
             <mixPorts>
-                <mixPort name="a2dp input" role="sink">
-                    <profile name="" format="AUDIO_FORMAT_PCM_16_BIT"
-                             samplingRates="44100 48000"
-                             channelMasks="AUDIO_CHANNEL_IN_MONO AUDIO_CHANNEL_IN_STEREO"/>
-                </mixPort>
+                <mixPort name="a2dp software output" role="source"/>
             </mixPorts>
             <devicePorts>
-                <devicePort tagName="BT A2DP In" type="AUDIO_DEVICE_IN_BLUETOOTH_A2DP" role="source">
-                    <profile name="" format="AUDIO_FORMAT_PCM_16_BIT"
-                             samplingRates="44100 48000"
-                             channelMasks="AUDIO_CHANNEL_IN_MONO AUDIO_CHANNEL_IN_STEREO"/>
-                </devicePort>
+                <devicePort tagName="BT LHDC Out" type="AUDIO_DEVICE_OUT_BLUETOOTH_A2DP" role="sink"
+                            encodedFormats="AUDIO_FORMAT_LHDC"/>
+                <devicePort tagName="BT LHDC Headphones" type="AUDIO_DEVICE_OUT_BLUETOOTH_A2DP_HEADPHONES" role="sink"
+                            encodedFormats="AUDIO_FORMAT_LHDC"/>
+                <devicePort tagName="BT LHDC Speaker" type="AUDIO_DEVICE_OUT_BLUETOOTH_A2DP_SPEAKER" role="sink"
+                            encodedFormats="AUDIO_FORMAT_LHDC"/>
             </devicePorts>
             <routes>
-                <route type="mix" sink="a2dp input"
-                       sources="BT A2DP In"/>
+                <route type="mix" sink="BT LHDC Out" sources="a2dp software output"/>
+                <route type="mix" sink="BT LHDC Headphones" sources="a2dp software output"/>
+                <route type="mix" sink="BT LHDC Speaker" sources="a2dp software output"/>
             </routes>
         </module>
 
