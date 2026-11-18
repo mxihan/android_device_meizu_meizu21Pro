@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.meizu.touchrate">
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="false"
+        android:icon="@drawable/ic_touch_rate"
+        android:label="@string/touch_rate_title">
+        <activity
+            android:name=".TouchRateSettingsActivity"
+            android:exported="true"
+            android:icon="@drawable/ic_touch_rate"
+            android:label="@string/touch_rate_title"
+            android:permission="android.permission.WRITE_SECURE_SETTINGS"
+            android:theme="@style/TouchRateDialogHost">
+            <intent-filter>
+                <action android:name="com.android.settings.action.EXTRA_SETTINGS" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.android.settings.category.ia.display" />
+            <meta-data
+                android:name="com.android.settings.group_key"
+                android:value="category_other" />
+            <meta-data
+                android:name="com.android.settings.keyhint"
+                android:value="meizu_touch_sampling_rate" />
+            <meta-data
+                android:name="com.android.settings.summary_uri"
+                android:value="content://org.meizu.touchrate.settings/getDynamicSummary" />
+        </activity>
+
+        <provider
+            android:name=".TouchRateSummaryProvider"
+            android:authorities="org.meizu.touchrate.settings"
+            android:exported="true"
+            android:permission="android.permission.WRITE_SECURE_SETTINGS" />
+
+        <service
+            android:name=".TouchRateTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_touch_rate"
+            android:label="@string/touch_rate_title"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+    </application>
+</manifest>

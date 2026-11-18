@@ -1,0 +1,10 @@
+type meizu_touch_rate_app, domain, coredomain;
+app_domain(meizu_touch_rate_app)
+
+allow meizu_touch_rate_app app_api_service:service_manager find;
+
+allow meizu_touch_rate_app sysfs:dir search;
+allow meizu_touch_rate_app sysfs_meizu_touch_rate:file { getattr open read };
+allow init sysfs_meizu_touch_rate:file { open write };
+
+set_prop(meizu_touch_rate_app, meizu_touch_rate_mode_prop)

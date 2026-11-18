@@ -1,0 +1,1 @@
+allow hal_power_default vendor_sysfs_meizu_touch_game:file { getattr open write };

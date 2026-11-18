@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="touch_rate_title">触控采样率</string>
+    <string name="touch_rate_auto">游戏自动</string>
+    <string name="touch_rate_auto_enabled">游戏自动已开启，进入游戏时使用 %1$s</string>
+    <string name="touch_rate_unavailable">触控采样率不可用</string>
+    <string name="touch_rate_error">触控采样率切换失败</string>
+</resources>

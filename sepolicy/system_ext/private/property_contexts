@@ -1,0 +1,1 @@
+persist.sys.meizu.touch_rate_mode u:object_r:meizu_touch_rate_mode_prop:s0 exact enum 120 480 auto

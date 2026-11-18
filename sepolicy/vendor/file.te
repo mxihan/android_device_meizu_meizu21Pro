@@ -8,3 +8,4 @@ type vendor_sysfs_aw20072, fs_type, sysfs_type;
 type vendor_sysfs_meizu_cpu_temp, fs_type, sysfs_type;
 type vendor_sysfs_meizu_gesture, fs_type, sysfs_type;
 type vendor_sysfs_subset_parts, fs_type, sysfs_type;
+type vendor_sysfs_meizu_touch_game, fs_type, sysfs_type;

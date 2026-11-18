@@ -1,0 +1,38 @@
+// SPDX-License-Identifier: Apache-2.0
+
+android_app {
+    name: "MeizuTouchRate",
+    srcs: ["src/**/*.java"],
+    platform_apis: true,
+    certificate: "platform",
+    system_ext_specific: true,
+    required: [
+        "meizu_touch_rate_default_permissions",
+        "meizu_touch_rate_init",
+    ],
+}
+
+prebuilt_etc {
+    name: "meizu_touch_rate_init",
+    src: "init.meizu_touch_rate.rc",
+    filename_from_src: true,
+    sub_dir: "init",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "meizu_touch_rate_default_permissions",
+    src: "default-permissions-org.meizu.touchrate.xml",
+    filename_from_src: true,
+    sub_dir: "default-permissions",
+    system_ext_specific: true,
+}
+
+cc_library_static {
+    name: "libmeizu_touch_rate_game_mode",
+    defaults: ["android.hardware.power-ndk_shared"],
+    vendor: true,
+    srcs: ["TouchRateGameMode.cpp"],
+    shared_libs: ["libbase"],
+    visibility: ["//vendor:__subpackages__"],
+}

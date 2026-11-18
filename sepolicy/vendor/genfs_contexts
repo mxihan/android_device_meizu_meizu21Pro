@@ -11,3 +11,4 @@ genfscon sysfs /devices/platform/main_touch.0/gesture u:object_r:vendor_sysfs_me
 genfscon proc /boost_pool/camera_pid u:object_r:vendor_proc_boost_pool:s0
 genfscon proc /mz_info/model_name u:object_r:vendor_proc_mz_info:s0
 genfscon proc /mz_info/rf_id u:object_r:vendor_proc_mz_info:s0
+genfscon sysfs /devices/platform/main_touch.0/touch_game_active u:object_r:vendor_sysfs_meizu_touch_game:s0

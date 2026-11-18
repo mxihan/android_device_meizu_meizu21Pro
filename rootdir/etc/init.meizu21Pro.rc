@@ -4,8 +4,10 @@
 
 on property:vendor.all.modules.ready=1
     write /sys/kernel/cnss/recovery 3
+    chown system system /sys/devices/platform/main_touch.0/touch_game_active
 
 on property:sys.boot_completed=1
+    chown system system /sys/devices/platform/main_touch.0/touch_game_active
     chmod 0660 /sys/class/leds/aw20072_led/all_light
     chmod 0660 /sys/class/leds/aw20072_led/effect
     chmod 0660 /sys/class/leds/aw20072_led/frame

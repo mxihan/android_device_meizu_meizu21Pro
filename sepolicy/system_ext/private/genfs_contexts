@@ -1,1 +1,3 @@
 genfscon sysfs /class/qcom-battery/reverse_chg_state u:object_r:sysfs_powershare_status:s0
+genfscon sysfs /devices/platform/main_touch.0/touch_report_rate u:object_r:sysfs_meizu_touch_rate:s0
+genfscon sysfs /devices/platform/main_touch.0/touch_report_rate_mode u:object_r:sysfs_meizu_touch_rate:s0

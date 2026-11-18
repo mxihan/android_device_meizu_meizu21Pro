@@ -228,6 +228,9 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     AwLight
 
+# Touch sampling rate
+PRODUCT_PACKAGES += MeizuTouchRate
+
 # Init
 PRODUCT_PACKAGES += \
     charger_fw_fstab.qti \
@@ -305,6 +308,8 @@ PRODUCT_PACKAGES += \
     vendor_firmware_mnt_mountpoint
 
 # Power
+$(call soong_config_set,qtipower,mode_ext_lib,//$(DEVICE_PATH):libmeizu_touch_rate_game_mode)
+
 PRODUCT_PACKAGES += \
     android.hardware.power-service-qti
 

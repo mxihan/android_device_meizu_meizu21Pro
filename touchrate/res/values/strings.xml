@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="touch_rate_title">Touch sampling rate</string>
+    <string name="touch_rate_standard">120 Hz</string>
+    <string name="touch_rate_high">480 Hz</string>
+    <string name="touch_rate_auto">Automatic for games</string>
+    <string name="touch_rate_auto_enabled">Game auto enabled. %1$s in games.</string>
+    <string name="touch_rate_unavailable">Touch sampling rate is unavailable</string>
+    <string name="touch_rate_error">Could not switch the touch sampling rate</string>
+</resources>

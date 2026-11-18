@@ -1,1 +1,2 @@
 user=_app seinfo=platform name=org.meizu.awlight domain=aw_light_app type=privapp_data_file levelFrom=all
+user=_app seinfo=platform name=org.meizu.touchrate domain=meizu_touch_rate_app type=app_data_file levelFrom=all
