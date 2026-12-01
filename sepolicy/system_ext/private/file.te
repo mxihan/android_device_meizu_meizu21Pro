@@ -1,2 +1,4 @@
 type sysfs_powershare_status, fs_type, sysfs_type;
 type sysfs_meizu_touch_rate, fs_type, sysfs_type;
+type sysfs_meizu_adfr, fs_type, sysfs_type;
+type sysfs_meizu_dynamic_te, fs_type, sysfs_type;

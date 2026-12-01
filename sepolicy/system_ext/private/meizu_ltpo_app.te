@@ -1,0 +1,10 @@
+type meizu_ltpo_app, domain, coredomain;
+app_domain(meizu_ltpo_app)
+
+allow meizu_ltpo_app app_api_service:service_manager find;
+
+allow meizu_ltpo_app sysfs:dir search;
+allow meizu_ltpo_app { sysfs_meizu_adfr sysfs_meizu_dynamic_te }:file { getattr open read };
+allow init { sysfs_meizu_adfr sysfs_meizu_dynamic_te }:file { open write };
+
+set_prop(meizu_ltpo_app, meizu_ltpo_vrr_prop)

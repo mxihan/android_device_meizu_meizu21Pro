@@ -1,1 +1,3 @@
 persist.sys.meizu.touch_rate_mode u:object_r:meizu_touch_rate_mode_prop:s0 exact enum 120 480 auto
+persist.sys.meizu.ltpo_vrr u:object_r:meizu_ltpo_vrr_prop:s0 exact enum 0 1
+sys.meizu.dynamic_te_monitor u:object_r:meizu_ltpo_vrr_prop:s0 exact enum 0 1

@@ -231,6 +231,9 @@ PRODUCT_PACKAGES += \
 # Touch sampling rate
 PRODUCT_PACKAGES += MeizuTouchRate
 
+# LTPO variable refresh rate
+PRODUCT_PACKAGES += MeizuLtpo
+
 # Init
 PRODUCT_PACKAGES += \
     charger_fw_fstab.qti \
